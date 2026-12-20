@@ -1,0 +1,10 @@
+{
+  "name": "Lumen",
+  "short_name": "Lumen",
+  "start_url": "./home-design.html?reset=1",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
